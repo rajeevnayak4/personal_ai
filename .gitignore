@@ -1,0 +1,10 @@
+backend/.venv/
+backend/.pytest_cache/
+**/__pycache__/
+**/node_modules/
+desktop/dist/
+scripts/smoke-output/
+.DS_Store
+*.db
+*.db-wal
+*.db-shm
